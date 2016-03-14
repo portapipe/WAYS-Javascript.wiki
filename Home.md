@@ -1,3 +1,3 @@
 Welcome to the WAYS-Javascript wiki!
 
-Documentation
+[[Here the Documentation|Documentation]]
