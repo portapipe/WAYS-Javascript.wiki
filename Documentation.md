@@ -135,7 +135,7 @@ console.log(month[6]); //return 'June'
 ### setMonthString
 Set the name of the days. This will change the names on the timeToDate, dateToTime and date too!
 ```javascript
-WAYS. setMonthString(obj);
+WAYS.setMonthString(obj);
 
 // example
 // Italian Translation
