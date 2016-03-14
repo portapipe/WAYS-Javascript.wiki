@@ -58,3 +58,68 @@ WAYS.remove(key); //is the same of clear, just an alias
 // example
 WAYS.clear("My Cool Data");
 ```
+
+***
+
+## Date
+### timeToDate
+Return an object with all the data you can hope from a timestamp you'll pass:
+- timestamp
+- milliseconds
+- seconds
+- minutes
+- day
+- dayString //you can set this in your language with setDayString
+- dayOfWeek
+- month
+- monthString //you can set this in your language with setMonthString
+- year
+```javascript
+WAYS.timeToDate(timestamp);
+
+// example
+var myDate = WAYS.timeToDate(1457970651923);
+console.log(myDate.day); //will print out '14' that is the day of the timestamp passed
+```
+### dateToTime
+Return the same of timeToDate but instead of passing a timestamp you have to pass a regular date.
+SO it return an object containing all the data regarding date.
+```javascript
+WAYS.dateToTime(regularDate);
+
+// example
+WAYS.dateToTime('Aug 9, 1995'); //Return an object containing all the date data
+```
+### dayString
+Return all the day name (Monday, Tuesday...).
+You can translate that with setDayString (explained just below)
+```javascript
+WAYS.dayString;
+
+// example
+var days = WAYS.dayString;
+console.log(days[6]); //return 'Saturday'
+```
+### setDayString
+Set the name of the days. This will change the names on the timeToDate, dateToTime and date too!
+```javascript
+WAYS.setDayString(obj);
+
+// example
+//Italian Translation
+var days = { 1:"Lunedì", 2:"Martedì", 3:"Mercoledì", 4:"Giovedì", 5:"Venerdì", 6:"Sabato", 7:"Domenica" };
+WAYS.setDayString(days);
+console.log( WAYS.date().dayString ); //will print out the actual day (today is monday (n.1) so 'Lunedì')
+```
+
+### setMonthString
+Set the name of the days. This will change the names on the timeToDate, dateToTime and date too!
+```javascript
+WAYS. setMonthString(obj);
+
+// example
+// Italian Translation
+var monthList = { 1:"Gennaio", 2:"Febbraio", 3:"Marzo", 4:"Aprile", 5:"Maggio", 6:"Giugno", 7:"Luglio", 8:"Agosto", 9:"Settembre", 10:"Ottobre", 11:"Novembre", 12:"Dicembre" };
+WAYS.setMonthString(monthList);
+console.log( WAYS.date().monthString ); //will print the actual month translated (now is April (n.4) so "Aprile")
+```
