@@ -1,3 +1,4 @@
 - [[Home]]
 - [[Documentation]]
-  - [[Basics|Documentation#Basics]]
+  - [[Basics|Documentation#basics]]
+  - [[Persistent Data (localStorage)| Documentation#localstorage---persistent-data]]
