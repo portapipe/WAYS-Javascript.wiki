@@ -2,3 +2,4 @@
 - [[Documentation]]
   - [[Basics|Documentation#basics]]
   - [[Persistent Data (localStorage)| Documentation#localstorage---persistent-data]]
+  - [[Date|Documentation#date]]
