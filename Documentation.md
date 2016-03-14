@@ -90,6 +90,17 @@ WAYS.dateToTime(regularDate);
 // example
 WAYS.dateToTime('Aug 9, 1995'); //Return an object containing all the date data
 ```
+
+### date
+Return the same of timeToDate but instead of passing a timestamp you don't have to pass nothing.
+So it return an object containing all the data regarding the actual date. NOW!
+```javascript
+WAYS.date();
+
+// example
+console.log( WAYS.date().year ); //Return 2016 because today is the year 2016
+```
+
 ### dayString
 Return all the day name (Monday, Tuesday...).
 You can translate that with setDayString (explained just below)
@@ -111,7 +122,16 @@ var days = { 1:"Lunedì", 2:"Martedì", 3:"Mercoledì", 4:"Giovedì", 5:"Venerd�
 WAYS.setDayString(days);
 console.log( WAYS.date().dayString ); //will print out the actual day (today is monday (n.1) so 'Lunedì')
 ```
+### monthString
+Return all the month name (January, February...).
+You can translate that with setMonthString (explained just below)
+```javascript
+WAYS.monthString;
 
+// example
+var month = WAYS.monthString;
+console.log(month[6]); //return 'June'
+```
 ### setMonthString
 Set the name of the days. This will change the names on the timeToDate, dateToTime and date too!
 ```javascript
