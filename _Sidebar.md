@@ -1,2 +1,3 @@
-- [[Home|Home]]
-- [[Documentation|Documentation]]
+- [[Home]]
+- [[Documentation]]
+  - [[Basics]]
